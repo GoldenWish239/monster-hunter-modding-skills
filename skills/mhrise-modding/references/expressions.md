@@ -1,0 +1,30 @@
+# Rise / Sunbreak · BlendShape and LuaBoneSystem
+
+Use when adding character expressions or diagnosing missing, doubled or broken faces. Keep an approved neutral export and a source copy with intact morphs. Ask for the actual target slot, game build, active controller version and an authorized mesh or readback. Identify the MESH that contains the visible facial vertices. A head slot can be a placeholder. Do not assume the Wilds controller or a player rig applies to companions.
+
+## Reconstruct a small, measurable channel set
+
+1. List the source key, type, relative basis, intended movement, target part, exact output name and driver. Preserve the original model before T-pose baking. Measure the neutral and posed coordinates after the **same** transform. Translation cancels in a delta. For a nonlinear deformation, evaluate both endpoints before subtracting.
+2. Expand PMX group morphs recursively. Multiply weights along each path, sum contributions arriving at the same vertex and reject cycles. Separate vertex, material, UV and bone leaves. A removed overlay or a texture change may have no vertex equivalent. Report unsupported components. Do not fill channel counts with zero deltas.
+3. Match the final topology. Prefer stable source IDs. Otherwise constrain correspondence by side, material, surface, position and corner normal. Inspect ambiguous coincident lips and eyelids manually or stop on unresolved ties. Propagate a source delta to each intended split copy. Leave unrelated hair, teeth and outline layers unchanged unless explicitly meant to follow. Evaluate neutral, half and full activation on a duplicate scene.
+4. Check the **installed** LuaBoneSystem channel table and its actual clip mapping. One 3.0.3 profile listed 49 names. This is a vocabulary, not a required mesh count. Match exact Unicode and verify with the controller's name lookup. In that profile the name identifier uses Murmur3 over UTF-16LE. Check the implementation's seed and representation against a known mapping. Full- and half-width aliases can be driven together. Pick one spelling per equivalent movement after checking the clips. Track recognized, nonempty, exported and automatically driven counts separately.
+5. Begin with a distinctly asymmetric blink and one mouth shape. Confirm which side moves on the character, with a stationary control vertex on the opposite side. A manual slider verifies a different step from automatic driver selection.
+
+## Write and read back
+
+Probe a writer that explicitly supports **export** of these shapes. A successful neutral mesh round trip cannot establish this. If unavailable, preserve the source keys and export a local table of correspondences and displacements for later testing. Do not install tools or distribute third-party code as part of the mod.
+
+**Offline profile, conditional.** An observed Rise file pair used extension 2109148288 and internal version 21091000. For the tested keep-normals route, begin from a clean shape-free mesh. Inspect the BlendShape flag and section, material, bone and shape name remaps, strings, bounds and mesh buffers in their target order. Rebuild offsets and lengths together. Check 16-byte alignment at the element table, vertex data, shape payload and face data. One layout used packed 11/10/11 position deltas plus the base normal word. Confirm the active encoding, target range, bounds and normal handling before decoding. Do not apply those assumptions to every writer.
+
+Reopen with a fresh process. Compare by **name and affected vertex**, decoding against the correct relative basis and quantization range. Check counts, remaps, LOD targets, indices, untouched base positions, normals, UVs, skin, materials and skeleton. For a shape-only patch verify immutable byte ranges exactly. If a full export reorders vertices, establish correspondence first. Report maximum residual and its vertex per channel. Fail explicitly if the name-to-delta pairing changes, even if counts and total displacement match.
+
+**Offline test.** [RE Mesh Editor BlendShape](https://github.com/Dimcirui/RE-Mesh-Editor-BlendShape) 0.75.2 with Blender 5.3.1 exported a single-LOD static sample using Keep Custom Normals, shape export and loop splitting. Nine authored vertices became twelve rows after a UV split. Both shapes survived fresh import with shape reading enabled. Exchanging two name indices moved the wrong regions while the file still opened. This test does not cover normal fidelity, a skinned character or the driver.
+
+## Failure isolation
+
+- **In-game failure.** Appending a shape section to the file tail was associated with load crashes in a historical build. A second two-face layout passed offline parsing but crashed during loading. Quarantine failing builds. Restore the matched neutral baseline and controller. Test one supported target with a single useful channel before adding more. No universal one-target limit follows from these failures.
+- **In-game recovery on one outfit.** A second face worked on an independent equipment part after aligning root-to-head transforms, pairing the corresponding body and face per actor and hiding the redundant face. Check whether the second slot is free, what else it affects and how mixed equipment falls back. Test each face alone before testing switching.
+- **Visible but silent.** Read the actual mesh key list and active driver mapping. Test manual, then automatic. Check aliases, controller dependencies, conflicting writes and whether the visible instance receives the values. Do not change weights until a manual deformation identifies a geometry problem.
+- **Ghosting after a scene change.** Invalidate stale object references. Reacquire each gameplay, preview or event actor independently, pair parts under that actor and initialize only owned controls after readiness. Test load, dialogue, equipment swap, return and a second load. Capture the same views with and without the driver. A logged write does not establish a visible blink.
+
+Keep the accepted mesh, controller settings and affected parts as one rollback unit. Report offline readback, observed in-game behavior, failures and untested scenes separately.
