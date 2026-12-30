@@ -18,6 +18,16 @@ Open a fresh session in your test project after installing the skill for your ga
 
 **核对答案。** [崛起绑定与蒙皮](../skills/mhrise-modding/references/rig-and-skin.md)讲解了索引映射。索引 0 在准样中指向 Grip，在候选中指向 Tip。单独转动 Tip 比较顶点。只看权重和会漏掉这个错误。
 
+### Rise · Layered clothes / 多层服装
+
+> My coat lining flashes through on one turn. The leg test passed. A cuff shares seam vertices with the sleeve, and the lining has its own UVs. What would you check before deleting faces or widening the coat?
+
+> 转身时外套里有一块浅色闪出来，腿部检查全过了。袖口和袖子共享一些接缝顶点，里衬有独立 UV。删面或放宽外套前，先查什么？
+
+**Check your answer.** [Identify the surfaces](../skills/mhrise-modding/references/layered-clothing.md) with diagnostic colors, hide one at a time and inspect the same pose from two angles. A shared seam does not prove duplicate faces. Test lining against shell, preserve the cuff and keep material sorting as a competing explanation.
+
+**核对答案。** 临时分色、单独隐藏各层，从两个角度检查同一姿势。共享缝线不能证明整片重面。单测里衬和外套，保留袖口，并排查材质排序。
+
 ### Wilds · 荒野
 
 > My Wilds counter preview works. In one attempt the result samples are false, missing, true, true. Should a success-only overlay fire? Use the installed guides. Name the topic you opened and design one control sequence. Do not edit files or assume the signal was read correctly.

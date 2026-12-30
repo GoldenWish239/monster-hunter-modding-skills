@@ -8,6 +8,8 @@
 
 **没有游戏文件也能试。** 先做一项[只读练习](docs/quickstart.md)，看看 Agent 能否找出骨骼映射错误，或识别反击信号丢失。
 
+**腿没穿裙子，为什么跑起来还会露白？** 试试[多层服装排查](skills/mhrise-modding/references/layered-clothing.md)。先分清里衬、饰边、反向重面和显示问题，再决定改哪里。
+
 ## 选择技能
 
 | 技能 | 适用任务 |

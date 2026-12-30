@@ -25,6 +25,14 @@ Inspect every referenced file, including nested effects. Validate group members 
 
 **Offline UVS control.** A reader accepted identical synthetic UVS bytes under both the v7 and v8 profiles. The v8 case still lacked a matching Wilds texture. Treat this as evidence of overlapping parser layouts only. Resolve the texture revision and every sequence reference from the actual build.
 
+## When a directional sprite turns unexpectedly
+
+**In-game failure.** An asymmetric motif pointed in inconsistent directions. The proposed axis and UV changes were checked offline only. Establish the intended direction first, such as along travel, outward from a socket or upright on screen.
+
+Mark the top of a scratch texture and inspect the sampled atlas cell, UV order and any mirroring. Hold that mapping fixed while rotating the emitter under a fixed camera, then orbit a stationary emitter. Try motion along a known axis and against it. Record which axis reverses, which tracks the camera and when foreshortening hides the shape. Check near-zero speed and travel toward the camera. A single pre-rotation may compensate for only one view. Test a UV correction and a basis correction separately before combining them.
+
+When changing an attachment or provider, compare the original cue immediately before and after the custom one in the same motion. Record socket, position and timing, then interrupt and repeat. A neighboring stock cue moving with the edit is a reason to restore the original route and isolate the shared consumer. Confirm sharing on the target build.
+
 ## If only part of an effect appears
 
 **In-game observation.** A short ring cue showed a partial arrangement despite group-selection logs. **Offline observation.** Only a small fraction of the emitters were scheduled immediately. The rest started several updates into the effect. **Hypothesis.** A short-lived request or parent could end before its children started. Neither the trace nor the count proves that mechanism.

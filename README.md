@@ -8,6 +8,8 @@ A set of Markdown skills for AI agents working on PC cosmetic mods for **Monster
 
 **Try it without game files.** Run a [read-only exercise](docs/quickstart.md) to see if your agent can diagnose a swapped skin palette or a missing counter sample. You can ask in English or Chinese. The detailed guides are maintained in English.
 
+**Why does a coat still clip after the leg test passes?** Try the [layered clothing guide](skills/mhrise-modding/references/layered-clothing.md). It shows how to distinguish lining, trim, reverse faces and rendering artifacts before editing the model.
+
 ## Choose a starting point
 
 | Skill | Use it for |

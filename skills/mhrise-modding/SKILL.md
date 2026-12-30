@@ -1,14 +1,16 @@
 ---
 name: mhrise-modding
 license: CC-BY-4.0
-description: Build or troubleshoot Monster Hunter Rise and Sunbreak PC cosmetics. Use for weapons, Palico, Palamute, skin transfer, T-pose, Chain, LuaBoneSystem, BlendShape, materials, EFX, UVS, PFB, REFramework Lua, Wwise audio, action timing, load failures and Fluffy. 怪物猎人崛起、曙光的武器、随从猫、牙猎犬、狩猎笛音频、骨骼蒙皮、物理、表情、材质贴图、特效、动作、挂点、读档与打包排错。
+description: Build or troubleshoot Monster Hunter Rise and Sunbreak PC cosmetics. Use for weapons, Palico, Palamute, skin transfer, T-pose, layered clothing, clipping, Chain, LuaBoneSystem, BlendShape, materials, EFX, UVS, PFB, REFramework Lua, Wwise audio, action timing, load failures and Fluffy. 怪物猎人崛起、曙光的武器、随从猫、牙猎犬、狩猎笛音频、骨骼蒙皮、裙摆、里衬穿模、物理、表情、材质贴图、特效、动作、挂点、读档与打包排错。
 ---
 
 # Rise and Sunbreak cosmetic mods
 
-Use this entry for Rise cosmetic work. For a Wilds target, establish a separate target profile. Request the target equipment and build before choosing game-specific paths.
+Use this entry for Rise cosmetic work. For a Wilds target, establish a separate target profile. Look for the equipment and build in the supplied records before choosing game-specific paths. Ask for missing information only when it affects the next decision. A scene-only fit can start without a game installation.
 
 **Asset reminder.** Recommend local use within the creator's terms. Private sharing also needs permission. An MMD-only restriction can exclude even a personal game port. Anyone publishing a mod is responsible for checking and following the applicable terms. This guide's license covers no third-party assets.
+
+With clips alone, mark the first visible fault and a good frame in the same attempt. Align logs by a recognizable transition. Video frames and animation frames may diverge.
 
 ## Choose a task
 
@@ -16,6 +18,7 @@ Use this entry for Rise cosmetic work. For a Wilds target, establish a separate 
 
 - For EFX, UVS, provider scope, missing visuals or crashes after an effect edit, open [Native effects](references/native-effects.md). For Lua timing, duplicated bursts, weapon anchors or screen overlays, open [Action effects](references/action-effects.md).
 
+- For overlapping clothes, a changed silhouette, flashing patches or clipping, start with [Layered clothing](references/layered-clothing.md). Check intended layers at initial fitting, before selecting a physics fix.
 - For flipping hair, stiff accessories, cloth motion or collision tuning, open [Chain and anchors](references/chain.md).
 - For facial morphs, LuaBoneSystem mapping, double faces or load failures after adding expressions, open [Expression checks](references/expressions.md).
 

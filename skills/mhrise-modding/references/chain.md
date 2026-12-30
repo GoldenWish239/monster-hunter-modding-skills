@@ -2,6 +2,8 @@
 
 Use for hair, hemlines, sleeve ends and ornaments. First identify the moving part, its equipment owner and the exact animation. Get the neutral model, exported MESH, corresponding Chain, a known working reference and the solver or script versions. If only a scene is available, diagnose the rig and pose it without claiming native physics.
 
+For clothing, identify the surfaces first with [layered clothing checks](layered-clothing.md). If the reference is for motion alone, keep the user's outline and rest geometry as controls. Compare attachment, axes, weights and response separately. Bend one strip and check the neighbor stays independent. Reopen all affected LODs and compare the protected shape, UVs and shading. A successful motion reference may have a different cut or skeleton.
+
 ## Build a small working control
 
 1. Record active outfit and slot, dependencies, conflicts and any joint controller. Resolve which prefab or equipment path actually loads the chain. Separate a script-driven accessory from native Chain. Two writers can hide a valid change. Keep original physics on unrelated parts.

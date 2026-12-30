@@ -1,6 +1,6 @@
 # Wilds · counter confirmation, trails and glow
 
-Use for local cosmetic reactions. For track and provider selection open [native effects](native-effects.md). If installed, use mh-modding-core for the detailed runtime replay and coordinate checks. For a script-only test with no game files, implement a pure Lua decision function and a recording sink. Do not claim live integration.
+Use for local cosmetic reactions. For sprite direction, track and provider selection open [native effects](native-effects.md). If installed, use mh-modding-core for the detailed runtime replay and coordinate checks. For a script-only test with no game files, implement a pure Lua decision function and a recording sink. Do not claim live integration.
 
 ## Map observation to an attempt
 

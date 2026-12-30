@@ -18,6 +18,15 @@ Verify each actual visibility state before treating an overlap as a fit problem.
 
 Keep the target armature, bone order, bind matrices, material slots, and group/submesh structure for the first build. Select corresponding target surfaces and inspect their weights before assigning rigid or blended groups to replacement geometry. Reproduce the target's draw/sheath behavior, including any visibility groups. Some blades reuse one mesh with state-dependent bone scaling. Use the actual target weights and pose behavior to decide what to copy.
 
+## Locate a grip error
+
+**Diagnostic options.** These comparisons also work on other handheld props after identifying their own grip frames, movable groups and visibility states. The blade and sheath example does not imply that every weapon needs both parts.
+
+1. Reproduce the reported pose with the original pair. Substitute only the weapon, only the outfit, then both if possible. Inspect each hand separately during draw, held contact and recovery. Some releases are intentional. A single projected gap may disappear in a side view.
+2. Mark the palm contact, intended feature on the grip, shaft centerline and guard. Resolve error along and across the axis in weapon space. Compare cross-sections under each hand, excluding decorations from the shaft fit but checking their actual clearance. **Offline observation.** An apparently misplaced hand coincided with an oversized, off-center decorative handle. Moving the entire weapon would also have moved an already aligned component.
+3. If both contacts shift together, test the visual assembly's offset with its dependent parts. For a local error try recentering the contact surface, changing its radius or sliding a guard while locking agreed endpoints. If only the new outfit fails, inspect finger and wrist weights or pose corrections. Disable competing offsets for the comparison. Choose the smallest reversible edit supported by the result.
+4. Recheck untouched groups, weapon sockets, effects, stowed state and any mechanical travel. Preserve gameplay and action data. Use the same pose and user-marked landmarks to estimate residual error after each trial. Keep the original assembly if a local improvement breaks another state.
+
 ## Read back the exported files
 
 Keep the target shader, flags, parameters, and binding layout. Inspect each texture slot and its UV and channel requirements. In one sampled material, `UseNRRT=0` meant NRMR with normal XY in RG and roughness in A. Verify the target layout before packing originals. Use a version-aware MDF writer for path changes and confirm every texture resolves to the staged file or the same-build game resource.

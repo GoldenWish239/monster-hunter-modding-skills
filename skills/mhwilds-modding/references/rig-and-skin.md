@@ -15,6 +15,12 @@ Inventory the base skeleton, deform table, optional joints, Chain2, constraints,
 - Inventory vertices without positive deform weights, invalid sums and assignments outside each region's intended driver set. Restore the missing influence from an approved matching region. Preserve the artist's surface and material boundaries. Check every LOD separately.
 - When available, use the core skill's binding procedure for projection and quantization details. **Offline** one Wilds export used up to six influences with a byte-weight total of 255. Confirm actual writer settings, packed indices and decoded values. Never infer a global rig limit from this example.
 
+## Feet sink or float
+
+**In-game failure.** A replacement NPC's shoes sank into the ground. An offline edit moved the lower surface and tested several rigid tilts. That trial omitted locomotion, terrain and inverse kinematics (IK). The fix remained unconfirmed.
+
+For a hunter or NPC, compare the stock and replacement actor in the same outfit state, camera and place. On flat ground check heel and forefoot separately, then step, stop and try a slope. Distinguish the planted foot from the swinging one. A constant local offset suggests checking sole thickness, scale and bind landmarks first. A bend-dependent error calls for posing the foot and instep independently and reading back their influences. A terrain-only error calls for a matched runtime comparison of the original gait and IK. Check a low side view before raising the whole actor. Undo a trial that improves idle but causes sliding or floating during motion.
+
 ## Isolate the failure
 
 **Offline format probe.** In a synthetic skinned mesh with extension 241111606, the first half of a 16-byte skin record had two little-endian 32-bit words. Each held three 10-bit palette indices at shifts 0, 10 and 20. Treat the top two bits separately. The second half held byte weights, with the last two bytes zero in this sample. Confirm the vertex descriptor and supported layout before decoding another build. Reading eight single-byte indices as in a tested Rise layout will misidentify joints.

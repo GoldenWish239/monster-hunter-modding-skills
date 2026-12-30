@@ -27,6 +27,8 @@ Swapping the first and last entries of a three-joint palette kept the file reada
 - For an ornament that lifts only in motion, test the nearby helper joint independently. A platform-specific runtime helper can rotate separately from the limb that occupies the same rest position.
 - If adding a weapon changes an outfit, restore one weapon component at a time against the unchanged outfit. A chain filename in a log does not identify the mesh, bone table or chain as the cause.
 
+For a garment, preserve region membership through any mesh join. Check [layer separation](layered-clothing.md) at rest, under isolated poses and after export. A body-only test can miss one cloth layer crossing another.
+
 ## Acceptance and rollback
 
 Reopen the generated files. Check hierarchy and inverse relationships, active deform mapping, normalized weights, morph prerequisites and attachment names in each affected LOD. Pose the base and tip independently, both directions. Test protected regions for unintended displacement. Keep the previous mesh and matching runtime data until the user has checked loading, idle, running, crouching and the relevant draw or equipment change. Preserve the failing diff and restore the known-good combination if loading or motion regresses.

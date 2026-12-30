@@ -34,6 +34,14 @@ For a class-wide visual, historical scripts tried `get_IsWeaponOff` on the maste
 - **Screen-bound.** A constant-size dial can project a torso or arm location and draw in pixels. Test ultrawide, camera zoom and object loss. Skip only the overlay when its optional drawing library is unavailable. A world ring or weapon ribbon needs scene depth and stable orientation. A screen drawing can look convincing from one camera and fail from another.
 - **Particles.** Work backward from impact, reserving time for anticipation, travel, impact and decay. Check that the sum of the discrete displacement steps equals the intended drop. Keep linked pieces on the same clock, and inspect the first and last motion frames, bounds and contact height. Test repeated attacks for additive buildup.
 
+## When a large moving effect points the wrong way
+
+Separate **when it starts**, **where it starts** and **which way it travels**. For a stance with multiple follow-ups, identify the requested branch from a clip or the move list. Compare a whiff, the sibling branch and a confirmed counter. Decide whether anticipation belongs to every attempt or only a confirmed result. A successful clip alone cannot distinguish these policies.
+
+For a scene object with depth, compare available native emitters and a supported animated mesh route against the desired occlusion, motion and lifetime. A screen preview can test timing alone. On a scratch build, show an asymmetric front marker and the start and end positions. Check asset forward, parent basis, pivot and scale before tuning speed. Test stationary and moving owners, then move only the camera. Compare the path from the side and above, including slopes and a nearby wall.
+
+**Hypothesis to test.** A nearby actor's root may put a path beside the visible contact, especially with multiple targets. Record the chosen reference and its sample time. Treat that point as an estimate until measured against the intended impact. Compare a frozen release direction with a following anchor only if the design permits both. Verify the first visible frame, crossing and exit. After an interruption, hide only owned geometry and reset its transforms before reuse.
+
 ## Bound failures and roll back
 
 A cosmetic request can be unsupported, rejected, accepted but invisible, or visible with the wrong blend. Record each separately. For optional bursts, enqueue copied numbers with owner, event ID and expiration. Cap the queue, discard stale entries before dispatch, and revalidate the current owner. Avoid retrying an ambiguous request that could already have spawned. Isolate optional effects so a missing renderer cannot break an approved primary slash.

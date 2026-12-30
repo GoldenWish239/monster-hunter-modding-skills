@@ -8,6 +8,12 @@ Track the game build, target item, component version, enabled options, installed
 
 Lock accepted features separately. For example, when grip and sheath fit pass and the new material fails, keep the accepted mesh fixed and compare material dependencies. If the mesh and material table changed together, restore a compatible pair before isolating a field.
 
+## Align a clip with a measurement
+
+Start with what the user has. Mark the first visible fault and one good frame in the same attempt. Use presentation timestamps for variable-rate video. Record any cut, slow motion, crop or mirrored view. Label the affected side in actor space. If there is no log, propose the smallest additional observation that separates two explanations.
+
+Where logs exist, match a distinctive visible transition to an observed state change and check a second landmark later in that attempt. Keep video time, animation frame, simulation update and probe time in separate columns. Hit stop can hold animation while the camera moves. Dropped samples or an edit can invalidate a constant offset. If alignment is ambiguous, report a window and avoid changing a trigger by a guessed frame count. Compare the installed component version before combining different clips.
+
 ## Reproduce the first symptom
 
 | First observed problem | Inspect first | Smallest informative comparison |

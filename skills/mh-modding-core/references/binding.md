@@ -34,6 +34,8 @@ For linear blend skinning in one rig space, a useful reference is the weighted s
 
 Reopen the **saved** result in a fresh process. Inspect the exported bone remap, quantized influences, full transforms, seams and poses again where supported. Split vertices at UV boundaries may duplicate a position. Keep distinct physical layers separate. Include one bad sample such as swapped left/right weights with a sum of one. Require the validator to reject it. Preserve a rollback copy and describe remaining animation, physics and game checks separately.
 
+For adjacent sheets, record which pairs should move together, slide, touch at a seam or stay apart. Include a rest-shape control and test each relevant pair on the evaluated surface. A clean body-to-garment test says nothing about two garment layers. Check an intentional contact and a deliberately displaced patch before trusting a large pose sweep.
+
 ## Run an independent Blender check
 
 For a repeatable batch test, write two small local scripts or two modes of one script. The first reads the original, checks ownership and writes a new file. The second opens the saved candidate as the active file, reads a protected reference snapshot and evaluates poses without saving. These example filenames are for scripts you create in the user's scratch project.

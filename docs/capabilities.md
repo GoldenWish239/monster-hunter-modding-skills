@@ -2,9 +2,9 @@
 
 [English overview](../README.md) · [中文简介](../README.zh-CN.md)
 
-The tests below use original practice assets. Separate game-specific guides also describe historical observations on individual equipment and builds. Those observations cannot establish that another user's installation will work.
+The exercises use original practice assets. Field observations are identified separately. Separate game-specific guides also describe historical observations on individual equipment and builds. Those observations cannot establish that another user's installation will work.
 
-以下测试使用自制样本。专题中的历史实机经验只适用于当时的装备、版本与场景。本表不据此承诺其他安装环境的表现。
+练习使用自制样本，实机观察另作标注。专题中的历史实机经验只适用于当时的装备、版本与场景。本表不据此承诺其他安装环境的表现。
 
 | Task · 任务 | Observed · 已验证 | Open · 未验证 |
 |---|---|---|
@@ -14,6 +14,7 @@ The tests below use original practice assets. Separate game-specific guides also
 | Screen cues · 屏幕提示 | Revised screen effects displayed in both games after initial visibility and legibility failures. | Original Rise failure cause, operation without the optional plugin on that build, individual visual details, per-action accuracy and frame cost |
 | Geometry · 几何装配 | A two-level blade and sheath were aligned. A distant-level lining defect was corrected. Both levels had zero detected intersections on readback. | Real weapon pivots, animation, level switching during motion and mounted storage |
 | Static MESH · 静态网格 | Separate Rise and Wilds exports preserved 18 material submeshes and 9,252 triangles in a paired test. | Real target layouts, game loading and live rendering |
+| [Clothing layers · 服装分层](../skills/mhrise-modding/references/layered-clothing.md) | Reopened original Blender strips with four shape-key states. A section test distinguished a crossing, an entirely displaced lining and allowed seam contact even when body checks stayed clear. | Correspondence across arbitrary folds, live physics and in-game visibility |
 | Rig and skin · 骨架蒙皮 | Both format samples preserved reference bind transforms and three weighted joints. A swapped palette failed the posed test. An independent Blender repair corrected two adjacent straps. | Live skeleton drivers, cloth simulation and target-specific rig limits |
 | MDF and TEX · 材质贴图 | Two materials and three RGBA8 textures per game, with five mip levels each, passed the tested readbacks. Negative controls detected stale bindings, version, color-space and channel errors. | Real shader templates, block-compressed textures, external stream pairing and game lighting |
 | Package review · 压缩包 | An offline comparison of three material archives detected a broken reference, duplicate destination and mislabeled mask. | Manager UI, installation, dependency choices, uninstall and a complete material replacement package |
@@ -27,6 +28,10 @@ The tests below use original practice assets. Separate game-specific guides also
 | Mount attachment · 坐骑装配 | Reopened two original Blender rigs in five poses. Correcting the saddle parent removed motion drift while all 34 objects on the protected instance retained their transforms. | Actual Palamute or Seikret sockets, gameplay, collision, IK, motion range and cloth |
 | Sound replacement · 音效替换 | A synthetic indexed PCM container preserved every byte outside one selected slot. Four simulated playback windows covered normal play, longer play, cancellation and speed change. | Wwise encoding, game bank loading, native event selection, fades and listening on the target build |
 | Mix recovery · 音量恢复 | An in-memory Wilds exercise covered overlap, stale notifications, manual adjustments, mute and a change of session. | Device APIs, concurrency, write and readback failures, abrupt process exit and perceived balance |
+
+**Clothing field observation · 服装实测** In Rise, an updated skirt appeared narrower in game. Light patches still appeared during a run. The [offline comparisons](../skills/mhrise-modding/references/layered-clothing.md) had sampled selected leg and garment pairs. They did not identify the visible surface or establish live cloth behavior.
+
+崛起实机中，返修后裙摆收窄，但跑动仍有浅色块。离线检查只覆盖部分下身与裙装配对，未能确认露出的是哪一层，也未验证实时物理。
 
 **Evidence terms.** *Offline* labels a file, scene, simulated operation or measurement. *In-game* applies to a named observation in a running game. A log alone confirms only the recorded event. *Failure* describes a reproduced symptom. *Hypothesis* is an explanation awaiting a discriminating test.
 

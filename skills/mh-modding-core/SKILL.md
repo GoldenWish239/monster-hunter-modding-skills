@@ -17,7 +17,7 @@ description: Plan or troubleshoot PC Monster Hunter Rise and Wilds cosmetics acr
 5. For an actual blade and sheath, open [Measure paired geometry](references/paired-geometry.md) before aligning objects, correcting a clearance failure or comparing geometry after export. It also works with original meshes before a game-specific writer is available.
 6. Before changing rest poses, mapping bones or repairing weights, read [Skin transfer and posed checks](references/binding.md). Apply it to authorized mesh inputs even when only the authoring scene is available.
 7. For a staged build, ZIP comparison, installation mismatch or optional components, use [Fluffy component and archive review](references/fluffy.md).
-8. For a regression, an ambiguous installed version or a handoff, use [Iteration and evidence record](references/iteration.md). Carry forward the smallest reproducible state.
+8. For video or log feedback, a regression, an ambiguous installed version or a handoff, use [Iteration and evidence record](references/iteration.md). Carry forward the smallest reproducible state.
 9. For cosmetic Lua, action timing, duplicate effects or cleanup, open [Runtime checks](references/runtime.md). For attachments, trails, particle timing or screen overlays, open [Coordinates and lifetime](references/spatial-effects.md).
 10. For NPC, buddy or mount variants and shared renderers, open [Actor scope](references/actor-scope.md). For authorized audio inputs, preparation and playback verification, open [Audio checks](references/audio.md).
 

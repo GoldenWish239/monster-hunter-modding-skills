@@ -24,6 +24,8 @@ These are **Offline** examples from two inspected weapon materials. The paramete
 
 Keep packed numeric data in a non-color sampling path. Use distinct, known values per channel on a test tile and inspect decoded values at several mips. A normal-looking color image can still be a wrong roughness or normal map. Check normal orientation and tangent basis under a rotating light before interpreting a recess as a bump. Do not apply a Wilds NRRO decoder to these maps.
 
+If contrasting patches appear through a costume, use a fixed pose and temporary opaque per-layer colors to separate shading, sorting and [layer intersections](layered-clothing.md) before changing the shader.
+
 ## Isolate the symptom
 
 - **Dark seam only when zooming out.** Inspect UVs per face corner. Check both sides of the seam against the decoded mip chain. If the footprint crosses onto another island, pad the island or move only the affected loops inside the safe area. Rebuild the mip chain. Confirm near and far under the same lighting. Avoid a global UV offset.

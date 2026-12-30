@@ -1,7 +1,7 @@
 ---
 name: mhwilds-modding
 license: CC-BY-4.0
-description: Build or diagnose Monster Hunter Wilds PC cosmetics. Use for NPCs, Palico, Seikret, weapons, LODs, streaming, rigging, weights, Chain2, BlendShape, ShapeKeySystem, dye, EFX, UVS, PFB, REFramework Lua, audio, counter timing, glow, trails and Fluffy. 怪物猎人荒野 NPC 换装、随从猫、鹭鹰龙、武器、远景、骨骼蒙皮、物理、表情、材质染色、特效、反击、音效、发光、轨迹与脚本排错。
+description: Build or diagnose Monster Hunter Wilds PC cosmetics. Use for NPCs, Palico, Seikret, weapons, LODs, streaming, rigging, weights, Chain2, BlendShape, ShapeKeySystem, dye, EFX, UVS, PFB, REFramework Lua, audio, counter timing, glow, trails and Fluffy. 怪物猎人荒野 NPC 换装、随从猫、鹭鹰龙、武器、远景、骨骼蒙皮、脚陷地、物理、表情、材质染色、特效、反击、音效、发光、轨迹与脚本排错。
 ---
 
 # Wilds cosmetic mods
@@ -12,13 +12,15 @@ Confirm the game and installed update. Use a new staging directory and only inpu
 
 ## Route the task
 
+With clips alone, start from the visible symptom. Mark a repeatable event and align any logs to that attempt. Keep uncertain frame offsets explicit.
+
 For NPC costumes or shared faces, open [NPC scope](references/npc.md). For Palico, Seikret, saddles and rider clearance, open [Companions and mounts](references/companions.md). For a sound cue, playback timing or mix recovery, open [Runtime audio](references/audio.md).
 
-For provider scope, EFX groups, sprite atlases or a partial native effect open [Native effects](references/native-effects.md). For Lua, action timing, counters, glow or trails open [Action effects](references/action-effects.md). For a timed weapon effect resolve both the visual route and the event before editing.
+For provider scope, EFX groups, sprite atlases, arrows that rotate with the camera or a partial native effect open [Native effects](references/native-effects.md). For Lua, action timing, counters, glow or trails open [Action effects](references/action-effects.md). For a timed weapon effect resolve both the visual route and the event before editing.
 
 For flipping hair, cloth motion, collision presets or chain direction, open [Chain2 checks](references/chain2.md) first. For a face, blink, dialogue, missing morph or scene transition, open [ShapeKeySystem and expressions](references/expressions.md).
 
-For a rig, accessory or pose problem, first open [Rig and skin checks](references/rig-and-skin.md). For a scene-only task follow its donor comparison and independent pose tests. Skip equipment lookup when no game change is requested.
+For a rig, foot contact, accessory or pose problem, first open [Rig and skin checks](references/rig-and-skin.md). For a scene-only task follow its donor comparison and independent pose tests. Skip equipment lookup when no game change is requested.
 
 For texture paths, packed maps, unusual gloss, dye or dark surfaces, open [Material and texture diagnosis](references/materials.md). Trace the actual shader and material before choosing a channel interpretation.
 

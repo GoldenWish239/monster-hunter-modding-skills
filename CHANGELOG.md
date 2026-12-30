@@ -2,6 +2,13 @@
 
 ## Unreleased · 未发布
 
+### Field notes · 实测补遗
+
+- Added [layered clothing diagnostics](skills/mhrise-modding/references/layered-clothing.md) and a [no-file exercise](docs/quickstart.md). Expanded Rise grip, motion reference and moving effect checks, and Wilds foot contact, sprite orientation and adjacent cue checks.
+- 新增多层服装排查和无素材练习。补充崛起握持、运动参考和立体特效路径，以及荒野脚部接地、贴片方向与相邻特效检查。各案例保留实测范围。
+
+### Initial preview · 首次预览
+
 - Added three standalone skill entries with English instructions, bilingual descriptions and 28 topic guides for shared workflows, Rise / Sunbreak and Wilds.
 - Added bilingual introductions, [project installation](docs/install.md), [practice prompts](docs/quickstart.md), [FAQ](docs/faq.md), [contribution guidance](CONTRIBUTING.md) and [rights information](docs/rights.md).
 - Documented offline checks and their limits in the [evidence table](docs/capabilities.md). Added lessons from two screen effects that displayed in game after revision. No runtime scripts or test assets are included.
